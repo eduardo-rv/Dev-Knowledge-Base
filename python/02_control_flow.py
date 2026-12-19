@@ -13,6 +13,7 @@ else:
 
 print(f"Final bill: {bill_total}")
 
+
 # Match statements
 http_status = 404
 
@@ -28,11 +29,13 @@ match http_status:
     case _: # Default case (else)
         print("Unknown Status")
 
+
 # For loop - use when you known how many times to iterate
 favorites = ["Expresso", "Cake", "Sandwich"]
 
 for idx, item in enumerate(favorites):
     print(f"{idx}: {item}")
+
 
 # While loop
 count = 0
@@ -48,6 +51,7 @@ for item in favorites:
     if item == "Sandwich":
         break       # stops the loop completely
     print(item)
+
 
 # pass is a placeholder that does nothing - prevents empty block systax errors
 for i in range(3):
